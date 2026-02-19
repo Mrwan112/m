@@ -1,0 +1,11 @@
+{{
+    "prefix": "!",
+    "owners": [
+        "1304789287010570272",
+        "1439921498700779521",
+        ""
+    ],
+    "Guild": "1327578578245914634",
+    "token": "MTQ3NDA1MTU4MjMwMjc0ODg1OA.GWOYyZ.qGhLBH3dkfei_Zs5iwUgwyG9ID7wFbeH9C9g08",
+    "db": "mongodb+srv://hemsl4732_db_user:80UwxqAmFORcb0Fn@cluster0.u0ykewv.mongodb.net/?appName=Cluster0"
+}
